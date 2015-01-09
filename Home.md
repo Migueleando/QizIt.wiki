@@ -12,7 +12,7 @@
 
 *    Dispositivos: Smartphones y Tablet
 
-### Permisos:
+### Permisos
 *    Compras integradas
 
 *    Identidad
@@ -33,7 +33,13 @@
 
 *    Crear cuentas y establecer contraseñas
 
+### Virtualización y Pruebas
+
+Dispositivos usados para pruebas (Fisicos: Samsumg Galaxy 4 y HTC One M7; Virtuales: Google Nexus 5)
+
 ### Maquetación
+
+Aqui poner Screenshoots y fuente usada (HVC Font)
 
 ### Mecánica de juego
 
