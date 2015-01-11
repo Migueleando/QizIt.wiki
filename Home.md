@@ -41,6 +41,8 @@ Dispositivos usados para pruebas (Fisicos: Samsumg Galaxy 4 y HTC One M7; Virtua
 
 Aqui poner Screenshoots y fuente usada (HVC Font)
 
+![Splash screen](https://drive.google.com/file/d/0B6aaGDoaIRZSU2NjOUs0emM3WlU/view?usp=sharing)
+
 ### Mecánica de juego
 
 
