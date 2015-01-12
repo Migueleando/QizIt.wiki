@@ -43,6 +43,8 @@ Aqui poner Screenshoots y fuente usada (HVC Font)
 
 ![Splash screen](https://drive.google.com/file/d/0B6aaGDoaIRZSU2NjOUs0emM3WlU/view?usp=sharing)
 
+[Splash screen](https://drive.google.com/file/d/0B6aaGDoaIRZSU2NjOUs0emM3WlU/view?usp=sharing)
+
 ### Mecánica de juego
 
 
