@@ -28,13 +28,13 @@
 
 Para llevar a cabo las pruebas y poder implementar el juego vamos a usar los siguientes dispositivos:
 
-Fisicos
--------
+### Fisicos
+
 * Moviles: Samsumg Galaxy 4, HTC One M7
 * Tablets: Google Nexus 10
 
-Virtuales
----------
+### Virtuales
+
 * Moviles: Google Nexus 5
 
 ## Diseño
