@@ -1,4 +1,4 @@
-# Qiz It!
+### Qiz It!
 
 ### Introducción
 * Juego de estrategia basado en preguntas con las que el jugador deberá rellenar las casillas de su color, el jugador que mas casillas tenga rellenadas de su color cuando finalize la partida, será el ganador de la misma.
