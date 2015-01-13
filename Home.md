@@ -1,4 +1,4 @@
-### Qiz It!
+# Qiz It!
 
 ## Introducción
 
