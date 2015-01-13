@@ -41,7 +41,7 @@ Dispositivos usados para pruebas (Fisicos: Samsumg Galaxy 4 y HTC One M7; Virtua
 
 Fuente usada: HVC Font
 
-![Icon](https://lh5.googleusercontent.com/D-rsi1CkkpkcvNFmvo_DW-smId1zej9OoKOMikRKwDGNCvUoBk_GVVhyzFUkOJjEURFYFlV8fSw=w1342-h536)
+![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/1.png)
 
 ![1](https://lh6.googleusercontent.com/zzEa0mKhC-hOYOooRVtfVhHKOrsWv2yLv7llYCnTYjJZLQKnJlCQF57VSoTKZE6bTOK_TNURLAY=w1342-h536)
 
