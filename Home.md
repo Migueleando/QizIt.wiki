@@ -131,7 +131,7 @@ En cualquier momento el jugador activo puede usar uno de los objetos equipados (
 
 Ningun jugador puede pisar ninguna casilla coloreada, sea del color que sea, ni tan siquiera siendo el suyo propio.
 
-La partida acaba cuando:
+La partida acaba cuando (SOLO MODE):
 
 1. SUDDEN DEATH MODE: Cuando un jugador falla ya no juega mas. Se acaba cuando los 4 ya no pueden hacer movimientos y gana el que ha sumado mas puntos.
 2. CLASSIC MODE: Cuando ningun jugador puede moverse se acaba la partida y gana el jugador que haya sumado mas puntos.
