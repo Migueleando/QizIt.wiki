@@ -4,12 +4,14 @@
 
 * Quiz It es un proyecto integrador basado en un juego de preguntas y respuestas propuesto a los alumnos de 2º de DAM de la Universidad Europea de Madrid. Nuestra respuesta es este juego de estrategia para 4 jugadores que pone a prueba tus conocimientos y capacidad para tomar decisiones. Para ganar no basta con que seas el mas listo, si no que tambien has de ser el mejor estratega.
 
+
 ## Requisitos:
 
 *    Sistema Operativo: Android
 *    SDK Minima: API 14, Android 4.1.x (Ice Cream)
 *    Compilación con JDK 1.7
 *    Dispositivos: Smartphones y Tablet
+
 
 ## Permisos
 
@@ -24,9 +26,10 @@
 *    Usar cuentas del dispositivo
 *    Crear cuentas y establecer contraseñas
 
+
 ## Virtualización y Pruebas
 
-Para llevar a cabo las pruebas y poder implementar el juego vamos a usar los siguientes dispositivos:
+Para llevar a cabo las pruebas y poder testear el juego vamos a usar varios dispositivos
 
 ### Fisicos
 
@@ -37,13 +40,14 @@ Para llevar a cabo las pruebas y poder implementar el juego vamos a usar los sig
 
 * Moviles: Google Nexus 5
 
+
 ## Diseño
 
 Fuente usada: HVC Font (Fuente gratuita)
 
-# Paleta
+### Paleta
 
-
+### Mock Ups
 
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/1.png)
 
@@ -88,9 +92,6 @@ Fuente usada: HVC Font (Fuente gratuita)
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/IconSet2.png)
 
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/IconSet3.png)
-
-
-
 
 
 
