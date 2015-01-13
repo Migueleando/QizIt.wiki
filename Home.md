@@ -1,10 +1,11 @@
 # Qiz It!
 
+![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/Icon.png)
+
+
 ## Introducción
 
 Qiz It es un proyecto integrador basado en un juego de preguntas y respuestas propuesto a los alumnos de 2º de DAM de la Universidad Europea de Madrid. Nuestra respuesta es este juego de estrategia para 4 jugadores que pone a prueba tus conocimientos y capacidad para tomar decisiones. Para ganar no basta con que seas el mas listo, si no que tambien has de ser el mejor estratega.
-
-![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/Icon.png)
 
 
 ## Requisitos:
