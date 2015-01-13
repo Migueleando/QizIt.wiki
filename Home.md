@@ -49,48 +49,73 @@ Fuente usada: HVC Font (Fuente gratuita)
 
 ### Mock Ups
 
+- Pantalla de carga con ProgressBar para establecer conexion con BBDD y recuperar los datos necesarios
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/1.png)
 
+- Menu Inicial
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/2.png)
 
+- Solo Mode > Modalidad de Solo Mode
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/3a.png)
 
+- Multiplayer >
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/3b.png)
 
+- Shop >
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/3c.png)
 
+- Achievements >
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/3d.png)
 
+- Solo Mode > Modalidad > Tema de las preguntas
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/4.png)
 
+- Solo Mode > Modalidad > Ingles > Equipamiento
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/5.png)
 
+- Solo Mode > Modalidad > Ingles > Equipamiento > Confirmación
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/6.png)
 
+- Pantalla de Juego
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/7.png)
 
+- Pantalla de Juego > Pregunta (se lanza al intentar colorear una casilla)
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/7a.png)
 
+- Pantalla de Juego > Informacion sobre turno actual
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/7b.png)
 
+- Pantalla de Juego > Boton Ajustes
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/7c.png)
 
+- Pantalla de Juego > Boton Ajustes > Icono Home
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/7d.png)
 
+- Pantalla de Juego > Juego Finalizado > Achievements logrados
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/8a.png)
 
+- Pantalla de Juego > Juego Finalizado > Experiencia ganada y nivel actual
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/8b.png)
 
+- Pantalla de Juego > Juego Finalizado > Dinero ganado
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/8c.png)
 
+- Pantalla de Juego > Juego Finalizado > Posicion
+![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/8d.png)
+
+- Pantalla de Juego > Juego Finalizado > Reintentar tablero o Menu principal
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/9.png)
 
+- Icono de Aplicación
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/icon.png)
 
+- Free Flat Iconset1
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/IconSet1.png)
 
+- Free Flat Iconset2
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/IconSet2.png)
 
+- Free Solid Outlined Iconset
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/IconSet3.png)
 
 
