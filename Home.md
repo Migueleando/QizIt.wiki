@@ -48,6 +48,8 @@ Fuente usada: HVC Font (Fuente gratuita)
 
 ### Paleta
 
+Se ha usado la siguiente paleta de colores. Cabe destacar que de dichos colores se usan diferentes tonalidades para representar sombreados.
+![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/Paleta.png)
 
 ### Mock Ups
 
