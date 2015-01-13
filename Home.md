@@ -125,5 +125,14 @@ Fuente usada: HVC Font (Fuente gratuita)
 
 ### Mecánica de juego
 
+La partida empieza con cada jugador en una esquina coloreada de su respectivo color. En el turno de cada jugador este puede moverse a una casilla adyacente (arriba, abajo, izquierda, derecha) siempre y cuando responda una pregunta; si lo hace correctamente entonces se considera un movimiento valido y se mueve a la nueva posición coloreando esta de su color. Acto seguido podra seguir intentando moverse y asi hasta que falle. Cada casilla suma puntos.
 
+En cualquier momento el jugador activo puede usar uno de los objetos equipados (cada objeto tiene solo 1 uso durante la partida actual).
+
+Ningun jugador puede pisar ninguna casilla coloreada, sea del color que sea, ni tan siquiera siendo el suyo propio.
+
+La partida acaba cuando:
+
+1. SUDDEN DEATH MODE: Cuando un jugador falla ya no juega mas. Se acaba cuando los 4 ya no pueden hacer movimientos y gana el que ha sumado mas puntos.
+2. CLASSIC MODE: Cuando ningun jugador puede moverse se acaba la partida y gana el jugador que haya sumado mas puntos.
  
