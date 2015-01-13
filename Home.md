@@ -2,6 +2,8 @@
 
 ## Introducción
 
+![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/Icon.png)
+
 * Quiz It es un proyecto integrador basado en un juego de preguntas y respuestas propuesto a los alumnos de 2º de DAM de la Universidad Europea de Madrid. Nuestra respuesta es este juego de estrategia para 4 jugadores que pone a prueba tus conocimientos y capacidad para tomar decisiones. Para ganar no basta con que seas el mas listo, si no que tambien has de ser el mejor estratega.
 
 
@@ -106,8 +108,6 @@ Fuente usada: HVC Font (Fuente gratuita)
 - Pantalla de Juego > Juego Finalizado > Reintentar tablero o Menu principal
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/9.png)
 
-- Icono de Aplicación
-![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/Icon.png)
 
 - Free Flat Iconset1
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/IconSet1.png)
