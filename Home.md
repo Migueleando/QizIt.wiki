@@ -107,7 +107,7 @@ Fuente usada: HVC Font (Fuente gratuita)
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/9.png)
 
 - Icono de Aplicación
-![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/icon.png)
+![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/Icon.png)
 
 - Free Flat Iconset1
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/IconSet1.png)
