@@ -1,5 +1,4 @@
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/Icon.png)
-
 # Qiz It!
 
 ## Introducción
