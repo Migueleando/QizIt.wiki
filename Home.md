@@ -1,7 +1,7 @@
 # Qiz It!
 
 ### Introducción
-* Juego de estrategia basado en preguntas con las que el jugador deberá rellenar las casillas de su color, el jugador que mas casillas tenga rellenadas de su color, será el ganador de la partida.
+* Juego de estrategia basado en preguntas con las que el jugador deberá rellenar las casillas de su color, el jugador que mas casillas tenga rellenadas de su color cuando finalize la partida, será el ganador de la misma.
 ### Requisitos:
 
 *    Sistema Operativo: Android
@@ -38,6 +38,8 @@
 Dispositivos usados para pruebas (Fisicos: Samsumg Galaxy 4 y HTC One M7; Virtuales: Google Nexus 5)
 
 ### Maquetación
+
+Fuente usada: HVC Font
 
 ![Icon](https://lh5.googleusercontent.com/D-rsi1CkkpkcvNFmvo_DW-smId1zej9OoKOMikRKwDGNCvUoBk_GVVhyzFUkOJjEURFYFlV8fSw=w1342-h536)
 
