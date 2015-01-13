@@ -27,11 +27,11 @@
 ## Virtualización y Pruebas
 
 Para llevar a cabo las pruebas y poder implementar el juego vamos a usar los siguientes dispositivos:
-    * Fisicos: 
-          * Moviles: Samsumg Galaxy 4, HTC One M7
-          * Tablets: Google Nexus 10
-    * Virtuales: 
-          * Moviles: Google Nexus 5
+* Fisicos: 
+** Moviles: Samsumg Galaxy 4, HTC One M7
+** Tablets: Google Nexus 10
+* Virtuales: 
+** Moviles: Google Nexus 5
 
 ## Diseño
 
