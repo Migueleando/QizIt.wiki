@@ -44,7 +44,7 @@ Para llevar a cabo las pruebas y poder testear el juego vamos a usar varios disp
 
 ## Diseño
 
-Fuente usada: HVC Font (Fuente gratuita)
+Fuente usada: HVD Font (Fuente gratuita)
 
 ### Paleta
 
