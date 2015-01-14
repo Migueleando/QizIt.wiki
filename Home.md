@@ -9,7 +9,7 @@ Qiz It es un proyecto integrador basado en un juego de preguntas y respuestas pr
 ## Requisitos
 
 *    Sistema Operativo: Android
-*    SDK Minima: API 14, Android 4.1.x (Ice Cream)
+*    SDK Minima: API 16, Android 4.1.x (Jelly Bean)
 *    Compilación con JDK 1.7
 *    Dispositivos: Smartphones y Tablet
 
