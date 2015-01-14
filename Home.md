@@ -44,7 +44,10 @@ Para llevar a cabo las pruebas y poder testear el juego vamos a usar varios disp
 
 ## Diseño
 
-Fuente usada: HVD Comic Serif Pro (Fuente gratuita): http://www.fontsquirrel.com/fonts/HVD-Comic-Serif-Pro
+### Fuente 
+
+Se ha usado la fuente gratuita HVD Comic Serif Pro:
+http://www.fontsquirrel.com/fonts/HVD-Comic-Serif-Pro
 
 ### Paleta
 
