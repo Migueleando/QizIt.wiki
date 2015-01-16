@@ -57,7 +57,13 @@ http://www.fontsquirrel.com/fonts/HVD-Comic-Serif-Pro
 ### Mock Ups
 
 - Pantalla de carga con ProgressBar para establecer conexion con BBDD y recuperar los datos necesarios
-![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/1.png)
+![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/0.png)
+
+- Pantalla de Login
+![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/1a.png)
+
+- Pantalla de Registro
+![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/1b.png)
 
 - Menu Inicial
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/2.png)
